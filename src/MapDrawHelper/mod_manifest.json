@@ -1,0 +1,12 @@
+{
+  "id": "MapDrawHelper",
+  "name": "绘图Helper (Map Draw Helper)",
+  "author": "CICSilver",
+  "description": "Client-side lazy-brush stroke stabilizer for Slay the Spire 2 map drawing. Purely client-side (affects_gameplay: false).",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false,
+  "min_game_version": "0.111.1"
+}
